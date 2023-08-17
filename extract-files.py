@@ -44,6 +44,8 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libaudioclient_shim.so'),
     'system_ext/priv-app/ImsService/ImsService.apk': blob_fixup()
         .apktool_patch('blob-patches/ImsService'),
+    'system_ext/priv-app/LPPeService/LPPeService.apk': blob_fixup()
+        .apktool_patch('blob-patches/LPPeService'),
     (
         'vendor/bin/hw/android.hardware.audio.service-aidl.mediatek',
         'vendor/lib64/hw/android.hardware.soundtrigger3-impl.so',
